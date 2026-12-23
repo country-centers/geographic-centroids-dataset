@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Geographic Centroids Dataset — JSON, GeoJSON, CSV Download</title>
+<meta name="description" content="Download geographic center coordinates for 196 countries as JSON, GeoJSON, or CSV. Free open data, MIT license.">
+<meta name="keywords" content="country centroids download, geographic center json, country coordinates csv, centroids geojson download, country center dataset">
+<link rel="canonical" href="https://country-centers.github.io/geographic-centroids-dataset/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:#fff;color:#212529;line-height:1.6}
+nav{background:#fff;border-bottom:2px solid #000;padding:.7rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:#000;text-decoration:none}.logo span{color:#0d6efd}
+nav a{color:#6c757d;text-decoration:none;margin-left:1.2rem;font-size:.86rem}
+nav a:hover{color:#0d6efd}
+.hero{background:#f8f9fa;border-bottom:1px solid #dee2e6;padding:3rem 2rem;text-align:center}
+.hero h1{font-size:clamp(1.4rem,3vw,2.2rem);font-weight:700;margin-bottom:.6rem}
+.hero p{color:#6c757d;max-width:560px;margin:0 auto 1.5rem;font-size:.95rem}
+.badges{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.5rem}
+.badge{padding:.18rem .55rem;border-radius:3px;font-size:.72rem;font-weight:600}
+.b-g{background:#d1fae5;color:#065f46;border:1px solid #6ee7b7}
+.b-b{background:#dbeafe;color:#1e40af;border:1px solid #93c5fd}
+.b-o{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+.dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:800px;margin:0 auto}
+.dl-card{background:#fff;border:1px solid #dee2e6;border-radius:4px;padding:1.3rem;text-align:center}
+.dl-card .fmt{font-size:1.4rem;font-weight:800;margin-bottom:.4rem}
+.dl-card p{font-size:.82rem;color:#6c757d;margin-bottom:.8rem}
+.dl-btn{display:inline-block;padding:.5rem 1.2rem;border-radius:4px;font-weight:600;font-size:.85rem;text-decoration:none;transition:opacity .2s}
+.dl-json{background:#0d6efd;color:#fff}.dl-csv{background:#198754;color:#fff}.dl-geo{background:#6610f2;color:#fff}
+.dl-btn:hover{opacity:.85}
+.container{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+pre{background:#212529;color:#f8f9fa;padding:1rem;border-radius:4px;overflow-x:auto;font-size:.8rem;margin:.6rem 0}
+h2{font-size:1.1rem;font-weight:700;margin:1.5rem 0 .6rem;border-bottom:1px solid #dee2e6;padding-bottom:.3rem}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:.6rem 0}
+th{background:#f8f9fa;border-bottom:2px solid #000;padding:.45rem .7rem;text-align:left;font-size:.76rem;text-transform:uppercase;letter-spacing:.4px}
+td{padding:.42rem .7rem;border-bottom:1px solid #dee2e6;color:#495057}
+footer{background:#f8f9fa;border-top:2px solid #000;padding:1.2rem 2rem;text-align:center;font-size:.8rem;color:#6c757d;margin-top:2rem}
+footer a{color:#0d6efd;text-decoration:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="https://country-centers.github.io/">Country <span>Centers</span></a>
+  <div>
+    <a href="https://country-centers.github.io/">Home</a>
+    <a href="https://github.com/country-centers/geographic-centroids-dataset" target="_blank">GitHub</a>
+  </div>
+</nav>
+<div class="hero">
+  <h1>Geographic Centroids Dataset</h1>
+  <p>Free download of geographic center coordinates for 196 countries. No API key, no sign-up.</p>
+  <div class="badges">
+    <span class="badge b-g">MIT License</span>
+    <span class="badge b-b">196 Countries</span>
+    <span class="badge b-o">3 Formats</span>
+    <span class="badge b-b">WGS84</span>
+  </div>
+  <div class="dl-grid">
+    <div class="dl-card">
+      <div class="fmt" style="color:#0d6efd">JSON</div>
+      <p>Full dataset with all fields. Best for JavaScript, Python apps.</p>
+      <a class="dl-btn dl-json" href="https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.json" target="_blank">Download JSON</a>
+    </div>
+    <div class="dl-card">
+      <div class="fmt" style="color:#198754">CSV</div>
+      <p>Spreadsheet-ready. Import into Excel, Pandas, R.</p>
+      <a class="dl-btn dl-csv" href="https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.csv" target="_blank">Download CSV</a>
+    </div>
+    <div class="dl-card">
+      <div class="fmt" style="color:#6610f2">GeoJSON</div>
+      <p>Direct import into QGIS, Mapbox, Leaflet.</p>
+      <a class="dl-btn dl-geo" href="https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.geojson" target="_blank">Download GeoJSON</a>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <h2>Code Examples</h2>
+  <pre>// JavaScript
+fetch('https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.json')
+  .then(r => r.json())
+  .then(d => {
+    const turkey = d.countries.find(c => c.name === 'Türkiye');
+    console.log(turkey.latitude, turkey.longitude); // 39.245472  35.487361
+  });</pre>
+  <pre># Python
+import urllib.request, json
+with urllib.request.urlopen('https://raw.githubusercontent.com/country-centers/geographic-centroids-dataset/main/data/centroids.json') as r:
+    data = json.loads(r.read())
+print(data['countries'][0])  # Afghanistan: 33.836267, 66.008448</pre>
+
+  <h2>Data Fields</h2>
+  <table>
+    <tr><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr><td>name</td><td>string</td><td>Official country name</td></tr>
+    <tr><td>latitude</td><td>number</td><td>Centroid latitude, WGS84</td></tr>
+    <tr><td>longitude</td><td>number</td><td>Centroid longitude, WGS84</td></tr>
+    <tr><td>capital</td><td>string</td><td>Capital city</td></tr>
+    <tr><td>continent</td><td>string</td><td>Continent</td></tr>
+    <tr><td>area_km2</td><td>number</td><td>Total area in km²</td></tr>
+    <tr><td>population</td><td>number</td><td>Population (2024)</td></tr>
+    <tr><td>google_maps</td><td>string</td><td>Google Maps link</td></tr>
+  </table>
+</div>
+<footer>
+  <p><strong>Geographic Centroids Dataset</strong> · <a href="https://country-centers.github.io/">Country Centers</a> · MIT License</p>
+</footer>
+</body>
+</html>
