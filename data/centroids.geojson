@@ -1,0 +1,3534 @@
+{
+  "type": "FeatureCollection",
+  "name": "Country Geographic Centers",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Afghanistan",
+        "slug": "afghanistan",
+        "capital": "Kabul",
+        "continent": "Asia",
+        "population": 43884000,
+        "area_km2": 652230
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.008448,
+          33.836267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Albania",
+        "slug": "albania",
+        "capital": "Tirana",
+        "continent": "Europe",
+        "population": 2777689,
+        "area_km2": 28748
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.053819,
+          41.142482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Algeria",
+        "slug": "algeria",
+        "capital": "Algiers",
+        "continent": "Africa",
+        "population": 45606480,
+        "area_km2": 2381741
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.653091,
+          28.14889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Andorra",
+        "slug": "andorra",
+        "capital": "Andorra la Vella",
+        "continent": "Europe",
+        "population": 77543,
+        "area_km2": 468
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.560756,
+          42.541327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Angola",
+        "slug": "angola",
+        "capital": "Luanda",
+        "continent": "Africa",
+        "population": 35588987,
+        "area_km2": 1246700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.536985,
+          -12.292316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Antigua and Barbuda",
+        "slug": "antigua-and-barbuda",
+        "capital": "Saint John's",
+        "continent": "North America",
+        "population": 93219,
+        "area_km2": 442
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.792184,
+          17.284096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Argentina",
+        "slug": "argentina",
+        "capital": "Buenos Aires",
+        "continent": "South America",
+        "population": 46654581,
+        "area_km2": 2780400
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.173077,
+          -35.378679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armenia",
+        "slug": "armenia",
+        "capital": "Yerevan",
+        "continent": "Asia",
+        "population": 2777970,
+        "area_km2": 29743
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.932425,
+          40.289009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Australia",
+        "slug": "australia",
+        "capital": "Canberra",
+        "continent": "Oceania",
+        "population": 26461166,
+        "area_km2": 7692024
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.491119,
+          -25.732311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Austria",
+        "slug": "austria",
+        "capital": "Vienna",
+        "continent": "Europe",
+        "population": 9104772,
+        "area_km2": 83871
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.130673,
+          47.585657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Azerbaijan",
+        "slug": "azerbaijan",
+        "capital": "Baku",
+        "continent": "Asia",
+        "population": 10412651,
+        "area_km2": 86600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.541278,
+          40.28926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahamas",
+        "slug": "bahamas",
+        "capital": "Nassau",
+        "continent": "North America",
+        "population": 412623,
+        "area_km2": 13943
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.551494,
+          24.223986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahrain",
+        "slug": "bahrain",
+        "capital": "Manama",
+        "continent": "Asia",
+        "population": 1463265,
+        "area_km2": 765
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.563496,
+          26.035519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bangladesh",
+        "slug": "bangladesh",
+        "capital": "Dhaka",
+        "continent": "Asia",
+        "population": 172954319,
+        "area_km2": 147570
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.242,
+          23.845678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barbados",
+        "slug": "barbados",
+        "capital": "Bridgetown",
+        "continent": "North America",
+        "population": 281200,
+        "area_km2": 430
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.561218,
+          13.181054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belarus",
+        "slug": "belarus",
+        "capital": "Minsk",
+        "continent": "Europe",
+        "population": 9535420,
+        "area_km2": 207600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.033567,
+          53.53188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belgium",
+        "slug": "belgium",
+        "capital": "Brussels",
+        "continent": "Europe",
+        "population": 11590846,
+        "area_km2": 30528
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.639961,
+          50.637462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belize",
+        "slug": "belize",
+        "capital": "Belmopan",
+        "continent": "North America",
+        "population": 441471,
+        "area_km2": 22966
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.693889,
+          17.208319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Benin",
+        "slug": "benin",
+        "capital": "Porto-Novo",
+        "continent": "Africa",
+        "population": 13712828,
+        "area_km2": 112622
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.328741,
+          9.641217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhutan",
+        "slug": "bhutan",
+        "capital": "Thimphu",
+        "continent": "Asia",
+        "population": 787424,
+        "area_km2": 38394
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.406688,
+          27.421509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bolivia",
+        "slug": "bolivia",
+        "capital": "Sucre",
+        "continent": "South America",
+        "population": 12388571,
+        "area_km2": 1098581
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.684754,
+          -16.706877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bosnia and Herzegovina",
+        "slug": "bosnia-and-herzegovina",
+        "capital": "Sarajevo",
+        "continent": "Europe",
+        "population": 3210847,
+        "area_km2": 51197
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.773408,
+          44.171734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Botswana",
+        "slug": "botswana",
+        "capital": "Gaborone",
+        "continent": "Africa",
+        "population": 2630296,
+        "area_km2": 581730
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.798987,
+          -22.185772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brazil",
+        "slug": "brazil",
+        "capital": "Brasília",
+        "continent": "South America",
+        "population": 215313498,
+        "area_km2": 8515767
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.092482,
+          -10.780859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brunei",
+        "slug": "brunei",
+        "capital": "Bandar Seri Begawan",
+        "continent": "Asia",
+        "population": 449002,
+        "area_km2": 5765
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.727246,
+          4.5165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bulgaria",
+        "slug": "bulgaria",
+        "capital": "Sofia",
+        "continent": "Europe",
+        "population": 6519789,
+        "area_km2": 110879
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.217513,
+          42.768523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Burkina Faso",
+        "slug": "burkina-faso",
+        "capital": "Ouagadougou",
+        "continent": "Africa",
+        "population": 22489166,
+        "area_km2": 274222
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.755528,
+          12.269554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Burundi",
+        "slug": "burundi",
+        "capital": "Gitega",
+        "continent": "Africa",
+        "population": 12889576,
+        "area_km2": 27834
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.875083,
+          -3.357425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cabo Verde",
+        "slug": "cabo-verde",
+        "capital": "Praia",
+        "continent": "Africa",
+        "population": 593149,
+        "area_km2": 4033
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.975655,
+          15.945152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cambodia",
+        "slug": "cambodia",
+        "capital": "Phnom Penh",
+        "continent": "Asia",
+        "population": 16767842,
+        "area_km2": 181035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.902804,
+          12.715562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cameroon",
+        "slug": "cameroon",
+        "capital": "Yaoundé",
+        "continent": "Africa",
+        "population": 28647293,
+        "area_km2": 475442
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.736984,
+          5.693058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Canada",
+        "slug": "canada",
+        "capital": "Ottawa",
+        "continent": "North America",
+        "population": 38781292,
+        "area_km2": 9984670
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.293713,
+          61.376351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central African Republic",
+        "slug": "central-african-republic",
+        "capital": "Bangui",
+        "continent": "Africa",
+        "population": 5579144,
+        "area_km2": 622984
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.464809,
+          6.566322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chad",
+        "slug": "chad",
+        "capital": "N'Djamena",
+        "continent": "Africa",
+        "population": 17963211,
+        "area_km2": 1284000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.646251,
+          15.333078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chile",
+        "slug": "chile",
+        "capital": "Santiago",
+        "continent": "South America",
+        "population": 19629590,
+        "area_km2": 756102
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.364375,
+          -37.743607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "China",
+        "slug": "china",
+        "capital": "Beijing",
+        "continent": "Asia",
+        "population": 1409670000,
+        "area_km2": 9596960
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.832592,
+          36.559273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Colombia",
+        "slug": "colombia",
+        "capital": "Bogotá",
+        "continent": "South America",
+        "population": 52215503,
+        "area_km2": 1141748
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.083842,
+          3.909413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Comoros",
+        "slug": "comoros",
+        "capital": "Moroni",
+        "continent": "Africa",
+        "population": 888451,
+        "area_km2": 1861
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.680164,
+          -11.884217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Congo (Congo-Brazzaville)",
+        "slug": "congo-congo-brazzaville",
+        "capital": "Brazzaville",
+        "continent": "Africa",
+        "population": 5797805,
+        "area_km2": 342000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.218336,
+          -0.83888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Costa Rica",
+        "slug": "costa-rica",
+        "capital": "San José",
+        "continent": "North America",
+        "population": 5212173,
+        "area_km2": 51100
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.193528,
+          9.973437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Croatia",
+        "slug": "croatia",
+        "capital": "Zagreb",
+        "continent": "Europe",
+        "population": 3862305,
+        "area_km2": 56594
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.395725,
+          45.067505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cuba",
+        "slug": "cuba",
+        "capital": "Havana",
+        "continent": "North America",
+        "population": 11212191,
+        "area_km2": 109884
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.035212,
+          21.625298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cyprus",
+        "slug": "cyprus",
+        "capital": "Nicosia",
+        "continent": "Europe",
+        "population": 1251488,
+        "area_km2": 9251
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.989992,
+          34.915217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Czechia",
+        "slug": "czechia",
+        "capital": "Prague",
+        "continent": "Europe",
+        "population": 10827529,
+        "area_km2": 78866
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.314103,
+          49.732448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Democratic Republic of the Congo",
+        "slug": "democratic-republic-of-the-congo",
+        "capital": "Kinshasa",
+        "continent": "Africa",
+        "population": 102262808,
+        "area_km2": 2344858
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.645114,
+          -2.8798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Denmark",
+        "slug": "denmark",
+        "capital": "Copenhagen",
+        "continent": "Europe",
+        "population": 5932654,
+        "area_km2": 43094
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.05139,
+          55.965377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Djibouti",
+        "slug": "djibouti",
+        "capital": "Djibouti",
+        "continent": "Africa",
+        "population": 1136455,
+        "area_km2": 23200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.566454,
+          11.750156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dominica",
+        "slug": "dominica",
+        "capital": "Roseau",
+        "continent": "North America",
+        "population": 72737,
+        "area_km2": 750
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.356918,
+          15.436441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dominican Republic",
+        "slug": "dominican-republic",
+        "capital": "Santo Domingo",
+        "continent": "North America",
+        "population": 11228821,
+        "area_km2": 48671
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.496587,
+          18.896366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ecuador",
+        "slug": "ecuador",
+        "capital": "Quito",
+        "continent": "South America",
+        "population": 18001000,
+        "area_km2": 283561
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.772282,
+          -1.426241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Egypt",
+        "slug": "egypt",
+        "capital": "Cairo",
+        "continent": "Africa",
+        "population": 105914499,
+        "area_km2": 1002450
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.861209,
+          26.49292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Salvador",
+        "slug": "el-salvador",
+        "capital": "San Salvador",
+        "continent": "North America",
+        "population": 6336392,
+        "area_km2": 21041
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.871033,
+          13.73585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Equatorial Guinea",
+        "slug": "equatorial-guinea",
+        "capital": "Malabo",
+        "continent": "Africa",
+        "population": 1497888,
+        "area_km2": 28051
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.332886,
+          1.706961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eritrea",
+        "slug": "eritrea",
+        "capital": "Asmara",
+        "continent": "Africa",
+        "population": 3748901,
+        "area_km2": 117600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.852944,
+          15.357514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Estonia",
+        "slug": "estonia",
+        "capital": "Tallinn",
+        "continent": "Europe",
+        "population": 1322765,
+        "area_km2": 45228
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.535793,
+          58.671014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eswatini",
+        "slug": "eswatini",
+        "capital": "Mbabane",
+        "continent": "Africa",
+        "population": 1202047,
+        "area_km2": 17364
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.480024,
+          -26.561914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ethiopia",
+        "slug": "ethiopia",
+        "capital": "Addis Ababa",
+        "continent": "Africa",
+        "population": 128691692,
+        "area_km2": 1104300
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.600551,
+          8.622952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fiji",
+        "slug": "fiji",
+        "capital": "Suva",
+        "continent": "Oceania",
+        "population": 929741,
+        "area_km2": 18274
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163.407882,
+          -17.447562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Finland",
+        "slug": "finland",
+        "capital": "Helsinki",
+        "continent": "Europe",
+        "population": 5545475,
+        "area_km2": 338435
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.270795,
+          64.495359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "France",
+        "slug": "france",
+        "capital": "Paris",
+        "continent": "Europe",
+        "population": 68042591,
+        "area_km2": 551695
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2137,
+          46.2276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gabon",
+        "slug": "gabon",
+        "capital": "Libreville",
+        "continent": "Africa",
+        "population": 2388992,
+        "area_km2": 267668
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.789569,
+          -0.591656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gambia",
+        "slug": "gambia",
+        "capital": "Banjul",
+        "continent": "Africa",
+        "population": 2705992,
+        "area_km2": 11295
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.397582,
+          13.449729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Georgia",
+        "slug": "georgia",
+        "capital": "Tbilisi",
+        "continent": "Asia",
+        "population": 3728573,
+        "area_km2": 69700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.507526,
+          42.168801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Germany",
+        "slug": "germany",
+        "capital": "Berlin",
+        "continent": "Europe",
+        "population": 83794000,
+        "area_km2": 357114
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.381494,
+          51.106364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghana",
+        "slug": "ghana",
+        "capital": "Accra",
+        "continent": "Africa",
+        "population": 33475870,
+        "area_km2": 238533
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.216524,
+          7.953955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greece",
+        "slug": "greece",
+        "capital": "Athens",
+        "continent": "Europe",
+        "population": 10718565,
+        "area_km2": 131957
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.974819,
+          39.051181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greenland",
+        "slug": "greenland",
+        "capital": "",
+        "continent": "",
+        "population": 0,
+        "area_km2": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.345739,
+          74.735991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Grenada",
+        "slug": "grenada",
+        "capital": "Saint George's",
+        "continent": "North America",
+        "population": 125438,
+        "area_km2": 344
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.656682,
+          12.153373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guatemala",
+        "slug": "guatemala",
+        "capital": "Guatemala City",
+        "continent": "North America",
+        "population": 17843908,
+        "area_km2": 108889
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.360157,
+          15.696016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guinea",
+        "slug": "guinea",
+        "capital": "Conakry",
+        "continent": "Africa",
+        "population": 13531906,
+        "area_km2": 245857
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.943061,
+          10.434649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guinea-Bissau",
+        "slug": "guinea-bissau",
+        "capital": "Bissau",
+        "continent": "Africa",
+        "population": 2026778,
+        "area_km2": 36125
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.977514,
+          12.026922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guyana",
+        "slug": "guyana",
+        "capital": "Georgetown",
+        "continent": "South America",
+        "population": 813834,
+        "area_km2": 214969
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.980115,
+          4.793462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Haiti",
+        "slug": "haiti",
+        "capital": "Port-au-Prince",
+        "continent": "North America",
+        "population": 11724763,
+        "area_km2": 27750
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.690874,
+          18.938371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Honduras",
+        "slug": "honduras",
+        "capital": "Tegucigalpa",
+        "continent": "North America",
+        "population": 10593798,
+        "area_km2": 112492
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.625227,
+          14.821009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hungary",
+        "slug": "hungary",
+        "capital": "Budapest",
+        "continent": "Europe",
+        "population": 9967308,
+        "area_km2": 93028
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.396759,
+          47.163244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iceland",
+        "slug": "iceland",
+        "capital": "Reykjavik",
+        "continent": "Europe",
+        "population": 376248,
+        "area_km2": 103000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.596446,
+          64.998316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "India",
+        "slug": "india",
+        "capital": "New Delhi",
+        "continent": "Asia",
+        "population": 1428627663,
+        "area_km2": 3287263
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.607122,
+          22.887986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indonesia",
+        "slug": "indonesia",
+        "capital": "Jakarta",
+        "continent": "Asia",
+        "population": 277534122,
+        "area_km2": 1904569
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.270434,
+          -2.222961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iran",
+        "slug": "iran",
+        "capital": "Tehran",
+        "continent": "Asia",
+        "population": 87923432,
+        "area_km2": 1648195
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.276947,
+          32.570678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iraq",
+        "slug": "iraq",
+        "capital": "Baghdad",
+        "continent": "Asia",
+        "population": 42164965,
+        "area_km2": 438317
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.744977,
+          33.039804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ireland",
+        "slug": "ireland",
+        "capital": "Dublin",
+        "continent": "Europe",
+        "population": 5056935,
+        "area_km2": 70273
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.145044,
+          53.178221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Israel",
+        "slug": "israel",
+        "capital": "Jerusalem",
+        "continent": "Asia",
+        "population": 9174520,
+        "area_km2": 20770
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.997009,
+          31.447612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Italy",
+        "slug": "italy",
+        "capital": "Rome",
+        "continent": "Europe",
+        "population": 58870762,
+        "area_km2": 301340
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.071983,
+          42.786668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jamaica",
+        "slug": "jamaica",
+        "capital": "Kingston",
+        "continent": "North America",
+        "population": 2825544,
+        "area_km2": 10991
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.31881,
+          18.155226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Japan",
+        "slug": "japan",
+        "capital": "Tokyo",
+        "continent": "Asia",
+        "population": 123294513,
+        "area_km2": 377930
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.978348,
+          37.551177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jordan",
+        "slug": "jordan",
+        "capital": "Amman",
+        "continent": "Asia",
+        "population": 10203140,
+        "area_km2": 89342
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.770923,
+          31.245576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kazakhstan",
+        "slug": "kazakhstan",
+        "capital": "Astana",
+        "continent": "Asia",
+        "population": 19606633,
+        "area_km2": 2724900
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.286999,
+          48.155651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kenya",
+        "slug": "kenya",
+        "capital": "Nairobi",
+        "continent": "Africa",
+        "population": 55100586,
+        "area_km2": 580367
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82244,
+          0.550766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiribati",
+        "slug": "kiribati",
+        "capital": "South Tarawa",
+        "continent": "Oceania",
+        "population": 119000,
+        "area_km2": 811
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.525436,
+          0.615187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kuwait",
+        "slug": "kuwait",
+        "capital": "Kuwait City",
+        "continent": "Asia",
+        "population": 4310108,
+        "area_km2": 17818
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.594623,
+          29.340042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kyrgyzstan",
+        "slug": "kyrgyzstan",
+        "capital": "Bishkek",
+        "continent": "Asia",
+        "population": 6735347,
+        "area_km2": 199951
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.531796,
+          41.457672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laos",
+        "slug": "laos",
+        "capital": "Vientiane",
+        "continent": "Asia",
+        "population": 7633779,
+        "area_km2": 236800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.737872,
+          18.502302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Latvia",
+        "slug": "latvia",
+        "capital": "Riga",
+        "continent": "Europe",
+        "population": 1842226,
+        "area_km2": 64589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.908622,
+          56.85182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lebanon",
+        "slug": "lebanon",
+        "capital": "Beirut",
+        "continent": "Asia",
+        "population": 5489739,
+        "area_km2": 10452
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.87983,
+          33.920093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lesotho",
+        "slug": "lesotho",
+        "capital": "Maseru",
+        "continent": "Africa",
+        "population": 2330318,
+        "area_km2": 30355
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.228623,
+          -29.57973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Liberia",
+        "slug": "liberia",
+        "capital": "Monrovia",
+        "continent": "Africa",
+        "population": 5418377,
+        "area_km2": 111369
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.319864,
+          6.452233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Libya",
+        "slug": "libya",
+        "capital": "Tripoli",
+        "continent": "Africa",
+        "population": 7252573,
+        "area_km2": 1759540
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.009605,
+          27.030278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Liechtenstein",
+        "slug": "liechtenstein",
+        "capital": "Vaduz",
+        "continent": "Europe",
+        "population": 39584,
+        "area_km2": 160
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5409,
+          47.138206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lithuania",
+        "slug": "lithuania",
+        "capital": "Vilnius",
+        "continent": "Europe",
+        "population": 2718352,
+        "area_km2": 65300
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.888249,
+          55.327024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Luxembourg",
+        "slug": "luxembourg",
+        "capital": "Luxembourg City",
+        "continent": "Europe",
+        "population": 660809,
+        "area_km2": 2586
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.071764,
+          49.766824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madagascar",
+        "slug": "madagascar",
+        "capital": "Antananarivo",
+        "continent": "Africa",
+        "population": 28915653,
+        "area_km2": 587041
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.705998,
+          -19.373168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malawi",
+        "slug": "malawi",
+        "capital": "Lilongwe",
+        "continent": "Africa",
+        "population": 20405317,
+        "area_km2": 118484
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.289908,
+          -13.217226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malaysia",
+        "slug": "malaysia",
+        "capital": "Kuala Lumpur",
+        "continent": "Asia",
+        "population": 33573874,
+        "area_km2": 329847
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.698868,
+          3.792393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maldives",
+        "slug": "maldives",
+        "capital": "Malé",
+        "continent": "Asia",
+        "population": 521457,
+        "area_km2": 298
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.302271,
+          3.827816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mali",
+        "slug": "mali",
+        "capital": "Bamako",
+        "continent": "Africa",
+        "population": 22395489,
+        "area_km2": 1240192
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.539079,
+          17.344163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malta",
+        "slug": "malta",
+        "capital": "Valletta",
+        "continent": "Europe",
+        "population": 533286,
+        "area_km2": 316
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.403754,
+          35.921027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marshall Islands",
+        "slug": "marshall-islands",
+        "capital": "Majuro",
+        "continent": "Oceania",
+        "population": 42418,
+        "area_km2": 181
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.099531,
+          7.114469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mauritania",
+        "slug": "mauritania",
+        "capital": "Nouakchott",
+        "continent": "Africa",
+        "population": 4614974,
+        "area_km2": 1030700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.343398,
+          20.256218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mauritius",
+        "slug": "mauritius",
+        "capital": "Port Louis",
+        "continent": "Africa",
+        "population": 1300557,
+        "area_km2": 2040
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.849699,
+          -20.185542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mexico",
+        "slug": "mexico",
+        "capital": "Mexico City",
+        "continent": "North America",
+        "population": 128455567,
+        "area_km2": 1964375
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.530308,
+          23.949171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Micronesia",
+        "slug": "micronesia",
+        "capital": "Palikir",
+        "continent": "Oceania",
+        "population": 115023,
+        "area_km2": 702
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.260653,
+          6.967277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moldova",
+        "slug": "moldova",
+        "capital": "Chișinău",
+        "continent": "Europe",
+        "population": 2617820,
+        "area_km2": 33851
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.461397,
+          47.195102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Monaco",
+        "slug": "monaco",
+        "capital": "Monaco",
+        "continent": "Europe",
+        "population": 36469,
+        "area_km2": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.398974,
+          43.739846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mongolia",
+        "slug": "mongolia",
+        "capital": "Ulaanbaatar",
+        "continent": "Asia",
+        "population": 3398366,
+        "area_km2": 1564116
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.056287,
+          46.825806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Montenegro",
+        "slug": "montenegro",
+        "capital": "Podgorica",
+        "continent": "Europe",
+        "population": 626485,
+        "area_km2": 13812
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2385,
+          42.785818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morocco",
+        "slug": "morocco",
+        "capital": "Rabat",
+        "continent": "Africa",
+        "population": 37840044,
+        "area_km2": 446550
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.396435,
+          29.841692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mozambique",
+        "slug": "mozambique",
+        "capital": "Maputo",
+        "continent": "Africa",
+        "population": 32790338,
+        "area_km2": 801590
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.53789,
+          -17.268722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Myanmar",
+        "slug": "myanmar",
+        "capital": "Naypyidaw",
+        "continent": "Asia",
+        "population": 54409800,
+        "area_km2": 676578
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.48929,
+          21.16767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Namibia",
+        "slug": "namibia",
+        "capital": "Windhoek",
+        "continent": "Africa",
+        "population": 2604172,
+        "area_km2": 824292
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.211133,
+          -22.129247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nauru",
+        "slug": "nauru",
+        "capital": "Yaren",
+        "continent": "Oceania",
+        "population": 10876,
+        "area_km2": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.933132,
+          -0.520783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nepal",
+        "slug": "nepal",
+        "capital": "Kathmandu",
+        "continent": "Asia",
+        "population": 30034989,
+        "area_km2": 147181
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.916253,
+          28.247922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Netherlands",
+        "slug": "netherlands",
+        "capital": "Amsterdam",
+        "continent": "Europe",
+        "population": 17890323,
+        "area_km2": 41543
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.216814,
+          52.069791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Zealand",
+        "slug": "new-zealand",
+        "capital": "Wellington",
+        "continent": "Oceania",
+        "population": 5123800,
+        "area_km2": 270467
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.470705,
+          -41.829364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nicaragua",
+        "slug": "nicaragua",
+        "capital": "Managua",
+        "continent": "North America",
+        "population": 6948392,
+        "area_km2": 130373
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.03341,
+          12.845495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Niger",
+        "slug": "niger",
+        "capital": "Niamey",
+        "continent": "Africa",
+        "population": 26207977,
+        "area_km2": 1267000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.386034,
+          17.418464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nigeria",
+        "slug": "nigeria",
+        "capital": "Abuja",
+        "continent": "Africa",
+        "population": 223804632,
+        "area_km2": 923768
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.091239,
+          9.595315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Korea",
+        "slug": "north-korea",
+        "capital": "Pyongyang",
+        "continent": "Asia",
+        "population": 25971909,
+        "area_km2": 120538
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.183778,
+          40.150643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Macedonia",
+        "slug": "north-macedonia",
+        "capital": "Skopje",
+        "continent": "Europe",
+        "population": 2093599,
+        "area_km2": 25713
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.68383,
+          41.595005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Norway",
+        "slug": "norway",
+        "capital": "Oslo",
+        "continent": "Europe",
+        "population": 5474360,
+        "area_km2": 385207
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4096,
+          68.794273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oman",
+        "slug": "oman",
+        "capital": "Muscat",
+        "continent": "Asia",
+        "population": 4576298,
+        "area_km2": 309500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.092661,
+          20.601918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pakistan",
+        "slug": "pakistan",
+        "capital": "Islamabad",
+        "continent": "Asia",
+        "population": 231402117,
+        "area_km2": 881913
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.341343,
+          29.948497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palau",
+        "slug": "palau",
+        "capital": "Ngerulmud",
+        "continent": "Oceania",
+        "population": 18024,
+        "area_km2": 459
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.348033,
+          7.197636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palestine",
+        "slug": "palestine",
+        "capital": "Ramallah",
+        "continent": "Asia",
+        "population": 5371230,
+        "area_km2": 6220
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.233154,
+          31.952162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Panama",
+        "slug": "panama",
+        "capital": "Panama City",
+        "continent": "North America",
+        "population": 4351267,
+        "area_km2": 75417
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.121295,
+          8.514557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Papua New Guinea",
+        "slug": "papua-new-guinea",
+        "capital": "Port Moresby",
+        "continent": "Oceania",
+        "population": 10329931,
+        "area_km2": 462840
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.231524,
+          -6.470121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paraguay",
+        "slug": "paraguay",
+        "capital": "Asunción",
+        "continent": "South America",
+        "population": 7359000,
+        "area_km2": 406752
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398423,
+          -23.227519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Peru",
+        "slug": "peru",
+        "capital": "Lima",
+        "continent": "South America",
+        "population": 33359418,
+        "area_km2": 1285216
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.378065,
+          -9.154388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Philippines",
+        "slug": "philippines",
+        "capital": "Manila",
+        "continent": "Asia",
+        "population": 117337368,
+        "area_km2": 300000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.874682,
+          11.76275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Poland",
+        "slug": "poland",
+        "capital": "Warsaw",
+        "continent": "Europe",
+        "population": 38307726,
+        "area_km2": 312696
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.394322,
+          52.124772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portugal",
+        "slug": "portugal",
+        "capital": "Lisbon",
+        "continent": "Europe",
+        "population": 10247605,
+        "area_km2": 92212
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.590837,
+          39.587147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qatar",
+        "slug": "qatar",
+        "capital": "Doha",
+        "continent": "Asia",
+        "population": 2695122,
+        "area_km2": 11586
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.186831,
+          25.313075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Romania",
+        "slug": "romania",
+        "capital": "Bucharest",
+        "continent": "Europe",
+        "population": 19659267,
+        "area_km2": 238397
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.972942,
+          45.853464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Russia",
+        "slug": "russia",
+        "capital": "Moscow",
+        "continent": "Europe/Asia",
+        "population": 144444359,
+        "area_km2": 17098242
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.627588,
+          61.966853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rwanda",
+        "slug": "rwanda",
+        "capital": "Kigali",
+        "continent": "Africa",
+        "population": 13776698,
+        "area_km2": 26338
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.919061,
+          -1.992751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saint Kitts and Nevis",
+        "slug": "saint-kitts-and-nevis",
+        "capital": "Basseterre",
+        "continent": "North America",
+        "population": 53544,
+        "area_km2": 261
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.698545,
+          17.271042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saint Lucia",
+        "slug": "saint-lucia",
+        "capital": "Castries",
+        "continent": "North America",
+        "population": 180251,
+        "area_km2": 616
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.970316,
+          13.902671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saint Vincent and the Grenadines",
+        "slug": "saint-vincent-and-the-grenadines",
+        "capital": "Kingstown",
+        "continent": "North America",
+        "population": 110589,
+        "area_km2": 389
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.203353,
+          13.216216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samoa",
+        "slug": "samoa",
+        "capital": "Apia",
+        "continent": "Oceania",
+        "population": 222382,
+        "area_km2": 2831
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -172.161249,
+          -13.754596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Marino",
+        "slug": "san-marino",
+        "capital": "San Marino",
+        "continent": "Europe",
+        "population": 33745,
+        "area_km2": 61
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.442223,
+          43.936466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sao Tome and Principe",
+        "slug": "sao-tome-and-principe",
+        "capital": "São Tomé",
+        "continent": "Africa",
+        "population": 229359,
+        "area_km2": 964
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.726442,
+          0.444259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saudi Arabia",
+        "slug": "saudi-arabia",
+        "capital": "Riyadh",
+        "continent": "Asia",
+        "population": 36947025,
+        "area_km2": 2149690
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.536864,
+          24.122327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Senegal",
+        "slug": "senegal",
+        "capital": "Dakar",
+        "continent": "Africa",
+        "population": 17763163,
+        "area_km2": 196722
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.471306,
+          14.367789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Serbia",
+        "slug": "serbia",
+        "capital": "Belgrade",
+        "continent": "Europe",
+        "population": 6834326,
+        "area_km2": 88361
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.789252,
+          44.222148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Seychelles",
+        "slug": "seychelles",
+        "capital": "Victoria",
+        "continent": "Africa",
+        "population": 107118,
+        "area_km2": 452
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.062316,
+          -6.489978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sierra Leone",
+        "slug": "sierra-leone",
+        "capital": "Freetown",
+        "continent": "Africa",
+        "population": 8791092,
+        "area_km2": 71740
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.795016,
+          8.563086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Singapore",
+        "slug": "singapore",
+        "capital": "Singapore",
+        "continent": "Asia",
+        "population": 5637022,
+        "area_km2": 733
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.813468,
+          1.358921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Slovakia",
+        "slug": "slovakia",
+        "capital": "Bratislava",
+        "continent": "Europe",
+        "population": 5460185,
+        "area_km2": 49035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.480383,
+          48.704935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Slovenia",
+        "slug": "slovenia",
+        "capital": "Ljubljana",
+        "continent": "Europe",
+        "population": 2119411,
+        "area_km2": 20273
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.808104,
+          46.116119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Solomon Islands",
+        "slug": "solomon-islands",
+        "capital": "Honiara",
+        "continent": "Oceania",
+        "population": 740424,
+        "area_km2": 28896
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.638095,
+          -8.909583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Somalia",
+        "slug": "somalia",
+        "capital": "Mogadishu",
+        "continent": "Africa",
+        "population": 18143378,
+        "area_km2": 637657
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.706144,
+          4.748837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Africa",
+        "slug": "south-africa",
+        "capital": "Pretoria",
+        "continent": "Africa",
+        "population": 59893885,
+        "area_km2": 1221037
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.163341,
+          -29.015029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Korea",
+        "slug": "south-korea",
+        "capital": "Seoul",
+        "continent": "Asia",
+        "population": 51744876,
+        "area_km2": 100210
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.819094,
+          36.373353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Sudan",
+        "slug": "south-sudan",
+        "capital": "Juba",
+        "continent": "Africa",
+        "population": 10748272,
+        "area_km2": 619745
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.30112,
+          7.283531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spain",
+        "slug": "spain",
+        "capital": "Madrid",
+        "continent": "Europe",
+        "population": 47519628,
+        "area_km2": 505990
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.652637,
+          40.227234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sri Lanka",
+        "slug": "sri-lanka",
+        "capital": "Sri Jayawardenepura Kotte",
+        "continent": "Asia",
+        "population": 22037000,
+        "area_km2": 65610
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.703163,
+          7.615915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sudan",
+        "slug": "sudan",
+        "capital": "Khartoum",
+        "continent": "Africa",
+        "population": 46870000,
+        "area_km2": 1861484
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.935402,
+          15.980242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Suriname",
+        "slug": "suriname",
+        "capital": "Paramaribo",
+        "continent": "South America",
+        "population": 618040,
+        "area_km2": 163820
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.911071,
+          4.131245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sweden",
+        "slug": "sweden",
+        "capital": "Stockholm",
+        "continent": "Europe",
+        "population": 10521556,
+        "area_km2": 450295
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.754466,
+          62.7771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Switzerland",
+        "slug": "switzerland",
+        "capital": "Bern",
+        "continent": "Europe",
+        "population": 8812728,
+        "area_km2": 41285
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.215354,
+          46.798957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Syria",
+        "slug": "syria",
+        "capital": "Damascus",
+        "continent": "Asia",
+        "population": 21324367,
+        "area_km2": 185180
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.504565,
+          35.023003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Taiwan",
+        "slug": "taiwan",
+        "capital": "Taipei",
+        "continent": "Asia",
+        "population": 23420000,
+        "area_km2": 36193
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.949875,
+          23.752985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tajikistan",
+        "slug": "tajikistan",
+        "capital": "Dushanbe",
+        "continent": "Asia",
+        "population": 10143543,
+        "area_km2": 143100
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.015834,
+          38.529886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanzania",
+        "slug": "tanzania",
+        "capital": "Dodoma",
+        "continent": "Africa",
+        "population": 65497748,
+        "area_km2": 945087
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.813586,
+          -6.275097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thailand",
+        "slug": "thailand",
+        "capital": "Bangkok",
+        "continent": "Asia",
+        "population": 71801279,
+        "area_km2": 513120
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.003333,
+          15.1144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Timor-Leste",
+        "slug": "timor-leste",
+        "capital": "Dili",
+        "continent": "Asia",
+        "population": 1360596,
+        "area_km2": 14874
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.851076,
+          -8.823779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Togo",
+        "slug": "togo",
+        "capital": "Lomé",
+        "continent": "Africa",
+        "population": 8848699,
+        "area_km2": 56785
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.962272,
+          8.526788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tonga",
+        "slug": "tonga",
+        "capital": "Nuku'alofa",
+        "continent": "Oceania",
+        "population": 99532,
+        "area_km2": 747
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.868512,
+          -20.066556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trinidad and Tobago",
+        "slug": "trinidad-and-tobago",
+        "capital": "Port of Spain",
+        "continent": "North America",
+        "population": 1534937,
+        "area_km2": 5130
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.25845,
+          10.46883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tunisia",
+        "slug": "tunisia",
+        "capital": "Tunis",
+        "continent": "Africa",
+        "population": 11976182,
+        "area_km2": 163610
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.554626,
+          34.119405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Turkmenistan",
+        "slug": "turkmenistan",
+        "capital": "Ashgabat",
+        "continent": "Asia",
+        "population": 6341855,
+        "area_km2": 488100
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.375961,
+          39.115934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuvalu",
+        "slug": "tuvalu",
+        "capital": "Funafuti",
+        "continent": "Oceania",
+        "population": 11792,
+        "area_km2": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.520378,
+          -7.759093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Türkiye",
+        "slug": "turkiye",
+        "capital": "Ankara",
+        "continent": "Asia/Europe",
+        "population": 85279553,
+        "area_km2": 783562
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.487361,
+          39.245472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Uganda",
+        "slug": "uganda",
+        "capital": "Kampala",
+        "continent": "Africa",
+        "population": 47249585,
+        "area_km2": 241038
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.36704,
+          1.275691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ukraine",
+        "slug": "ukraine",
+        "capital": "Kyiv",
+        "continent": "Europe",
+        "population": 43531422,
+        "area_km2": 603550
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.255306,
+          49.160078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United Arab Emirates",
+        "slug": "united-arab-emirates",
+        "capital": "Abu Dhabi",
+        "continent": "Asia",
+        "population": 9890402,
+        "area_km2": 83600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.303746,
+          23.907828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United Kingdom",
+        "slug": "united-kingdom",
+        "capital": "London",
+        "continent": "Europe",
+        "population": 67736802,
+        "area_km2": 242495
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.886952,
+          54.147048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United States",
+        "slug": "united-states",
+        "capital": "Washington, D.C.",
+        "continent": "North America",
+        "population": 335893238,
+        "area_km2": 9833517
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.583333,
+          39.833333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Uruguay",
+        "slug": "uruguay",
+        "capital": "Montevideo",
+        "continent": "South America",
+        "population": 3517000,
+        "area_km2": 176215
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.01713,
+          -32.798251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Uzbekistan",
+        "slug": "uzbekistan",
+        "capital": "Tashkent",
+        "continent": "Asia",
+        "population": 36936100,
+        "area_km2": 447400
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.140411,
+          41.755984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vanuatu",
+        "slug": "vanuatu",
+        "capital": "Port Vila",
+        "continent": "Oceania",
+        "population": 334506,
+        "area_km2": 12189
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.700844,
+          -16.201268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vatican City",
+        "slug": "vatican-city",
+        "capital": "Vatican City",
+        "continent": "Europe",
+        "population": 800,
+        "area_km2": 0.44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.453418,
+          41.903314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Venezuela",
+        "slug": "venezuela",
+        "capital": "Caracas",
+        "continent": "South America",
+        "population": 28838499,
+        "area_km2": 912050
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.16884,
+          7.127732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vietnam",
+        "slug": "vietnam",
+        "capital": "Hanoi",
+        "continent": "Asia",
+        "population": 97468029,
+        "area_km2": 331212
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.300935,
+          16.642183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yemen",
+        "slug": "yemen",
+        "capital": "Sana'a",
+        "continent": "Asia",
+        "population": 34449825,
+        "area_km2": 527968
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.590602,
+          15.905421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zambia",
+        "slug": "zambia",
+        "capital": "Lusaka",
+        "continent": "Africa",
+        "population": 20569738,
+        "area_km2": 752618
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.774212,
+          -13.46011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zimbabwe",
+        "slug": "zimbabwe",
+        "capital": "Harare",
+        "continent": "Africa",
+        "population": 16320537,
+        "area_km2": 390757
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.851885,
+          -19.002537
+        ]
+      }
+    }
+  ]
+}
